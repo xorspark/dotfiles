@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Assumes MySpell is installed with en_US dictionary
 # Either gives you a random word or a random word that starts with whatever
 # letter in the first argument.

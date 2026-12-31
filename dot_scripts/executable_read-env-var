@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # modified from http://ix.io/3EVc
 # Read .env file for whatever program you are using it for.
 # Usage 

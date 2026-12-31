@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # attempting to learn bash completion. ignore.
 set -e
 cmds="help usage"

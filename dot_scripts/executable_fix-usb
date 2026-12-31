@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Force fix crappy usb behavior where the port(s) isn't recognized anymore
 set -eo pipefail
 

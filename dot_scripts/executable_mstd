@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Command line convert milliseconds to a string timestamp
 if [[ -z "$1" ]]; then
   printf 'Millisecond timestamp required.\n'

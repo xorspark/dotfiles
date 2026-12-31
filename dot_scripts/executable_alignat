@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # An attempt to write an alignment plugin called from within vim
 
 align_at="$1"

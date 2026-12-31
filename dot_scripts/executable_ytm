@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # download to mp4
 # using mpv + yt-dlp
 

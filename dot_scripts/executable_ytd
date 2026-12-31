@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # download to mp3 or vorbis
 # using mpv + yt-dlp
 

@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Generates a JSON array of objects grouped by a specified category key
 # with valuekeys containing random integers
 # This was used in my amCharts days, but is useful for generating

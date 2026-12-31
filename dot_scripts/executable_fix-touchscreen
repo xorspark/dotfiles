@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Because I'll never fucking remember this outright. Boom
 
 display_port="$(xrandr --listactivemonitors | grep -e "[^e]DP-1" | awk '{print $4}')"

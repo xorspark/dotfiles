@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Allows you to listen to youtube video's audio  only
 # using mpv + yt-dlp
 

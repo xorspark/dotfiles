@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Allows you to watch a twitch stream at the desired encoding rate
 # using mpv + yt-dlp
 twitch_name="$1"

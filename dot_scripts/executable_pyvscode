@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # forcing vscode/codium to recognize a project using pipenv
 curr_dir="$PWD"
 

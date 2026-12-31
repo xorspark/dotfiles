@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Growing list of radio stations to listen to while coding
 # I should probably store the stations in a different file or something...
 

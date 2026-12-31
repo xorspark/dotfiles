@@ -1,9 +1,8 @@
-#!/bin/bash
-
+#!/usr/bin/env bash
 
 # -- completion --
 # complete -C greet greet
-if [[ -n $COMP_LINE ]]; then 
+if [[ -n $COMP_LINE ]]; then
   printf "foo\nbar\n\nblah"
   exit
 fi

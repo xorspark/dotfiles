@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Add a comment character within vi/m
 # Ref: https://rwx.gg/tools/editors/vi/how/magic/
 

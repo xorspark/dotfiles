@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Script to create a minimal nginx docker container to push when standing up
 # an ECS stack using Cloudformation
 # This is helpful to debug any deployment issues by checking if the instance is

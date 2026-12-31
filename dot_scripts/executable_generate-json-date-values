@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Generates a JSON array of objects grouped by a date key which is incremented by
 # a day, week, month or year with value keys generating random integers
 # This was used in my amCharts days, but is useful for generating

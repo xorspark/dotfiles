@@ -4,7 +4,6 @@
 
 # do some detective work on what device you need to set
 # using pacmd list-sinks
-# Localise work pc's speaker/headphones is on index 3
 # shellcheck disable=SC2155
 readonly AUDIO_DEVICE_INDEXES="$(pactl list short sinks | grep -E '(alsa|bluez)_output' | cut -f1)"
 readonly VOLUME_PERCENT="18%"
@@ -50,6 +49,8 @@ stations=(
   'https://edmdnb.com:448/radio/8000/radio.mp3'
   # Radio Gameplay
   'https://c22.radioboss.fm:8144/GamePlay'
+  # DFM  - Party
+  'https://dfm-party.hostingradio.ru/dfmparty96.aacp'
   # SparkFM :)
   'http://192.168.1.35:9001/sparkfm.ogg'
 )

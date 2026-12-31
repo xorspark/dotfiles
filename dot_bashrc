@@ -71,7 +71,7 @@ _newx() {
   fi
   local IFS=$'\n'
   # ignore directories (for now)
-  local suggestions=($(compgen -W "$(ls -p "$SCRIPTS" | grep -v /)" -- "${COMP_WORDS[1]}"))
+  local suggestions=($(compgen -W "$(/usr/bin/ls -p "$SCRIPTS" | grep -v /)" -- "${COMP_WORDS[1]}"))
 
   COMPREPLY=("${suggestions[@]}")
 }
